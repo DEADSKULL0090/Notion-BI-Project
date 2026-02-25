@@ -1,0 +1,20 @@
+# Monday.com BI Agent - Dependencies
+# Core framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-dotenv==1.0.1
+
+# HTTP client for Monday.com API
+httpx==0.28.1
+
+# Groq LLM
+groq==0.15.0
+
+# Data validation
+pydantic==2.10.4
+
+# Template rendering
+jinja2==3.1.5
+
+# ASGI server
+gunicorn==23.0.0
